@@ -99,7 +99,8 @@ Toutes les tables : RLS `user_id = auth.uid()`, champs `updated_at` pour la sync
 
 ## 5. Organisation du travail à deux
 
-- Dépôt : `mireillembonda-coder/discipolat`, dossier `infinity-planner/`.
+- Dépôt : `mireillembonda-coder/infinity-planner` (anciennement dossier `infinity-planner/` du dépôt `discipolat`).
+- En ligne : https://mireillembonda-coder.github.io/infinity-planner/ — publiée automatiquement à chaque modification de `main`.
 - Une branche par fonctionnalité, fusion par *pull request* relue par l'autre.
 - Ce README fait foi : toute décision y est notée.
 
