@@ -1,6 +1,6 @@
 // Garde Infinity Planner en mémoire pour qu'il fonctionne sans internet.
 // Changer CACHE à chaque mise à jour des fichiers ci-dessous.
-var CACHE = 'infinity-planner-v6';
+var CACHE = 'pages-infinity-v1';
 var FILES = [
   './',
   'index.html',
@@ -35,7 +35,7 @@ self.addEventListener('install', function(event) {
 
 self.addEventListener('activate', function(event) {
   event.waitUntil(caches.keys().then(function(keys) {
-    return Promise.all(keys.filter(function(k) { return k.indexOf('infinity-planner-') === 0 && k !== CACHE; })
+    return Promise.all(keys.filter(function(k) { return k.indexOf('pages-infinity-') === 0 && k !== CACHE; })
       .map(function(k) { return caches.delete(k); }));
   }));
   self.clients.claim();
